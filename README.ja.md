@@ -85,6 +85,11 @@ const rightIdm = await pasori.waitForNfcIdm({readerId: 'right', signal});
 ```
 
 `readerId`は`left`や`right`のような作品内の論理名です。WebUSBのデバイス選択で、どの物理PaSoRiをその名前に割り当てるかを選びます。`card`には`spec`、`idm`、`pmm`が含まれます。
+`spec`は`Type2`か`Type3`で、`Type2`のとき`pmm`は`null`です。カードがないときは`readCardInfo()`が`null`を返します。
+`PasoriDevice.readIDm()`はIDmだけを返し、カードがないときは`''`です。
+
+`waitForNfcIdm`は`intervalMilliseconds`（読み取りの間隔、既定`250`、最小`100`）も受け取ります。
+`signal`を中断すると`AbortError`で拒否されますが、リーダーは接続されたままです。
 
 ## Compatibility
 
