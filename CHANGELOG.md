@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.1 - 2026-12-14
+
+- README に書かれていなかった機能を文書に追記（kubohiroya/turbowarp-plus-packages#201）。コードの変更はない。切り戻しは `@kubohiroya/turbowarp-webusb-pasori@0.8.0` に固定。
+
 ## 0.8.0 - 2026-11-22
 
 - family依存を更新（`turbowarp-extension-manifest` ^0.6.0）。切り戻しは `@kubohiroya/turbowarp-webusb-pasori@0.7.0` に固定。
