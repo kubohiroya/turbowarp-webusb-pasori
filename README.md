@@ -136,6 +136,11 @@ const rightIdm = await pasori.waitForNfcIdm({readerId: 'right', signal});
 `readerId` is a project-local logical name. The browser device picker decides
 which physical PaSoRi is assigned to that logical name. `readCardInfo()` returns
 `spec`, `idm`, and `pmm` when a supported tag is read.
+`spec` is `Type2` or `Type3`; `pmm` is `null` for `Type2`. It returns `null` when no card is present.
+`PasoriDevice.readIDm()` returns just the IDm, or `''` when no card is present.
+
+`waitForNfcIdm` also takes `intervalMilliseconds`, the pause between polls (default `250`, minimum `100`).
+Aborting `signal` rejects the promise with an `AbortError`; the reader stays connected.
 
 ## Compatibility
 
