@@ -6,11 +6,28 @@
   <meta name="description" content="デスクトップブラウザで名前付きPaSoRiからNFCカードのIDm/PMmを読むTurboWarp WebUSB PaSoRi拡張のガイド。">
   <title>TurboWarp WebUSB PaSoRi ガイド</title>
   <link rel="canonical" href="https://kubohiroya.github.io/turbowarp-webusb-pasori/ja/">
+  <link rel="stylesheet" href="../assets/site.css">
   <link rel="alternate" hreflang="en" href="https://kubohiroya.github.io/turbowarp-webusb-pasori/">
   <link rel="alternate" hreflang="ja" href="https://kubohiroya.github.io/turbowarp-webusb-pasori/ja/">
-  <link rel="stylesheet" href="../assets/site.css">
+  <link rel="stylesheet" href="../assets/package-overview.css">
 </head>
 <body>
+<section class="package-overview" data-package-overview aria-labelledby="overview-purpose">
+  <div class="overview-panel">
+    <p class="overview-name">WebUSB PaSoRi</p>
+    <h2 class="overview-purpose" id="overview-purpose">NFCカードのIDを読む</h2>
+    <div class="overview-example" role="img" aria-label="PaSoRiをUSB接続し、かざした対応カードのIDmを作品で受け取ります。WebUSB対応ブラウザーが必要です。">
+      <span class="overview-value">カード</span>
+      <span aria-hidden="true">→</span>
+      <span class="overview-value overview-result">IDm</span>
+    </div>
+  </div>
+</section>
+<div class="package-overview-guide">
+  <p>PaSoRiをUSB接続し、かざした対応カードのIDmを作品で受け取ります。WebUSB対応ブラウザーが必要です。</p>
+  <p><a href="https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&amp;project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-webusb-pasori%2Fsamples%2Fread-one-nfc-idm.sb3">エディターで試す</a> · <a href="https://github.com/kubohiroya/turbowarp-webusb-pasori/blob/main/README.ja.md">使い方と利用条件</a></p>
+</div>
+
   <header class="topbar"><div class="topbar-inner">
     <a class="brand" href="./">TurboWarp WebUSB PaSoRi</a>
     <nav class="nav" aria-label="Sections"><a href="#install">Install</a><a href="#blocks">ブロック</a><a href="#api">API</a><a href="#limits">制約</a></nav>
@@ -40,7 +57,6 @@ const idm = await pasori.waitForNfcIdm({readerId: 'left', signal});</code></pre>
   <footer>Source: <a href="https://github.com/kubohiroya/turbowarp-webusb-pasori">GitHub</a></footer>
 <!-- The shared TurboWarp Plus header. It inserts itself at the top of the
      page in a shadow root, so it cannot disturb the styles below. -->
-<script type="module"
-        src="https://kubohiroya.github.io/turbowarp-plus-site-header/dist/auto.js"></script>
+<script type="module" src="https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-plus-site-header@0.2.1/dist/auto.js"></script>
 </body>
 </html>
