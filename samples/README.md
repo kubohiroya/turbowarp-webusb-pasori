@@ -1,6 +1,6 @@
 # 最小デモ: read-one-nfc-idm
 
-[Editor](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-webusb-pasori%2Fsamples%2Fread-one-nfc-idm.sb3) · [SB3](https://kubohiroya.github.io/turbowarp-webusb-pasori/samples/read-one-nfc-idm.sb3)
+[TurboWarp Plus Editor](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-webusb-pasori%2Fsamples%2Fread-one-nfc-idm.sb3) · [SB3](https://kubohiroya.github.io/turbowarp-webusb-pasori/samples/read-one-nfc-idm.sb3)
 
 WebUSB対応HTTPSブラウザでConnectを明示クリックし、自分のPaSoRiを選びます。次にReadをクリックして自分のカードをかざすとIDmを表示します。Cで画面とruntime変数を消去できます。配布SB3の初期IDmは空です。
 
@@ -19,6 +19,6 @@ node --test scripts/verify-samples.mjs
 node scripts/prepare-pages.mjs
 ```
 
-unsandboxed用JSはSB3へ同梱し、Editorの通常の許可画面を使います。依存がある場合は全ID/URLを記録し、同梱JSはlicense/revision/SHA256を保持します。自動確認は音声・実機・点滅を開始せず初期状態/安全なcancel分岐だけを検証します。未検証を成功と表現しません。
+unsandboxed用JSはSB3へ同梱し、配布JSをそのまま使うため、TurboWarp Plus Editorでは確認画面なしに開きます。依存がある場合は全ID/URLを記録し、同梱JSはlicense/revision/SHA256を保持します。自動確認は音声・実機・点滅を開始せず初期状態/安全なcancel分岐だけを検証します。未検証を成功と表現しません。
 
 切戻し: サンプル・README・Pages追加をrevert。本体と既定フラグは変更しません。
