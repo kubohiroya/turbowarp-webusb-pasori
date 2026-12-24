@@ -15,7 +15,7 @@ TurboWarp WebUSB PaSoRiは、Sony PaSoRiリーダーからWebUSB経由でNFCカ�
 
 ## 最小デモ
 
-[TurboWarp Editorで開く](https://turbowarp.org/editor?project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-webusb-pasori%2Fsamples%2Fread-one-nfc-idm.sb3) · [SB3](https://kubohiroya.github.io/turbowarp-webusb-pasori/samples/read-one-nfc-idm.sb3)
+[TurboWarp Plus Editorで開く](https://kubohiroya.github.io/turbowarp-plus-editor/editor.html?lang=ja&project_url=https%3A%2F%2Fkubohiroya.github.io%2Fturbowarp-webusb-pasori%2Fsamples%2Fread-one-nfc-idm.sb3) · [SB3](https://kubohiroya.github.io/turbowarp-webusb-pasori/samples/read-one-nfc-idm.sb3)
 
 WebUSB対応HTTPSブラウザでConnectを明示クリックし、自分のPaSoRiを選びます。次にReadをクリックして自分のカードをかざすとIDmを表示します。Cで画面とruntime変数を消去できます。配布SB3の初期IDmは空です。
 
