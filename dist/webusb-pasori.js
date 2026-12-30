@@ -3,6 +3,9 @@
 // Description: Read NFC card IDm and PMm values with Sony PaSoRi over WebUSB.
 // By: Hiroya Kubo
 // License: MPL-2.0
+// Version: 0.8.3
+// Package: @kubohiroya/turbowarp-webusb-pasori
+// Repository: https://github.com/kubohiroya/turbowarp-webusb-pasori
 
 (function (Scratch) {
   'use strict';
