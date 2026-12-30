@@ -47,13 +47,13 @@ provide general NFC, NDEF payload, or transit-card history access.
 For package-based tooling:
 
 ```bash
-pnpm add --save-exact @kubohiroya/turbowarp-webusb-pasori@0.8.2
+pnpm add --save-exact @kubohiroya/turbowarp-webusb-pasori@0.8.3
 ```
 
 For direct TurboWarp loading:
 
 ```text
-https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-webusb-pasori@0.8.2/dist/webusb-pasori.js
+https://cdn.jsdelivr.net/npm/@kubohiroya/turbowarp-webusb-pasori@0.8.3/dist/webusb-pasori.js
 ```
 
 ## Quick start

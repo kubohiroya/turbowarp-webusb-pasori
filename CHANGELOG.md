@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.3 - 2026-12-30
+
+- エディターが作品の拡張の版を更新するときに照合する `dist/extension-package.json` を配布物に追加。API と実行時の動作は変わらない。切り戻しは `@kubohiroya/turbowarp-webusb-pasori@0.8.2` に固定。
+
 ## 0.8.2 - 2026-12-14
 
 - README と README.ja.md の冒頭に、機能を示す図版を掲げた（kubohiroya/turbowarp-plus-packages#204）。コードの変更はない。切り戻しは `@kubohiroya/turbowarp-webusb-pasori@0.8.1` に固定。
