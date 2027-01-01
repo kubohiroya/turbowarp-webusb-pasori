@@ -131,8 +131,8 @@ function checkPackageMetadata() {
     errors.push('package.json homepage must point to the Pages user guide');
   }
   if (packageMetadata.engines?.node !== '>=24') errors.push('package.json engines.node must be >=24');
-  if (packageMetadata.packageManager !== 'pnpm@11.28.8') {
-    errors.push('package.json packageManager must pin pnpm@11.28.8');
+  if (packageMetadata.packageManager !== 'pnpm@12.31.0') {
+    errors.push('package.json packageManager must pin pnpm@12.31.0');
   }
   for (const file of ['dist/', 'CHANGELOG.md', 'README.md', 'README.ja.md', 'LICENSE']) {
     if (!packageMetadata.files?.includes(file)) errors.push(`package.json files must include ${file}`);

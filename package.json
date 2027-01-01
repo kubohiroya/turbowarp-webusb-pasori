@@ -10,7 +10,7 @@
   "description": "A TurboWarp capability extension for reading Sony PaSoRi NFC card IDs through WebUSB.",
   "type": "module",
   "homepage": "https://kubohiroya.github.io/turbowarp-webusb-pasori/",
-  "packageManager": "pnpm@11.28.8",
+  "packageManager": "pnpm@12.31.0",
   "engines": {
     "node": ">=24"
   },
