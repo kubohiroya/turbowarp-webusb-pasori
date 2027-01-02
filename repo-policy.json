@@ -2,8 +2,19 @@
   "schemaVersion": 1,
   "productName": "TurboWarp WebUSB PaSoRi",
   "packageType": "capability-extension",
+  "author": {
+    "name": "Hiroya Kubo",
+    "email": "hiroya@cuc.ac.jp",
+    "url": "https://github.com/kubohiroya"
+  },
+  "repository": "kubohiroya/turbowarp-webusb-pasori",
   "licensePolicy": "mpl-2.0",
-  "packageManager": "pnpm",
+  "canonicalReadme": "README.md",
+  "localizedReadmes": {
+    "ja": "README.ja.md"
+  },
+  "packageManager": "pnpm@12.31.0",
+  "requiredFiles": ["README.md", "README.ja.md", "LICENSE", "CHANGELOG.md"],
   "homepage": "pages",
   "node": {
     "minimum": "24"
@@ -18,6 +29,10 @@
     "readerOwnership": "project-local reader names",
     "waitSemantics": "waitForNfcIdm waits for a named reader and supports AbortSignal"
   },
+  "migrationChecklist": [
+    "Keep the extension ID and the block opcodes that saved projects use.",
+    "Run pnpm run check before publishing generated artifacts."
+  ],
   "exceptions": {
     "webUsbRequiresUserGesture": true,
     "browserDevicePermission": true,
